@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="100"
+   height="101"
+   viewBox="0 0 100 101"
+   fill="none"
+   version="1.1"
+   id="svg13"
+   sodipodi:docname="blob.svg"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview15"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:zoom="7.7425743"
+     inkscape:cx="50.047954"
+     inkscape:cy="50.435422"
+     inkscape:window-width="1920"
+     inkscape:window-height="1016"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g6" />
+  <g
+     clip-path="url(#clip0_21_32)"
+     id="g6">
+    <path
+       d="m 50.18,97.836 c 26.0353,0 47.141,-21.1057 47.141,-47.1409 C 97.321,24.6598 76.2153,3.55414 50.18,3.55414 24.1448,3.55414 3.03912,24.6598 3.03912,50.6951 3.03912,76.7303 24.1448,97.836 50.18,97.836 Z"
+       fill="#9a4f38"
+       stroke="#000000"
+       stroke-width="5.19815"
+       id="path2" />
+    <path
+       d="m 67.9152,39.6791 c -12.391,-4.1163 -23.2732,-1.758 -28.6385,2.9905 -1.2809,1.1259 -2.1924,2.2504 -3.045,3.7578 -0.356,0.6293 -0.923,1.9056 -1.1361,2.5665 -1.6742,6.9809 -0.4103,11.7108 4.2682,16.1716 0.2879,0.2057 0.6562,0.4756 0.8197,0.598 2.8919,2.3975 5.0743,2.6813 8.6893,2.9948 2.8186,0.0115 5.2328,-0.7183 8.1203,-3.8593 6.5774,-7.7882 -5.2729,-12.7921 -3.2895,-18.9383 0.9677,-4.2211 8.7259,-5.8461 14.2116,-6.2816 z"
+       fill="#ebdfa1"
+       stroke="#000000"
+       stroke-width="4.42906"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path4"
+       style="stroke-width:3;stroke-miterlimit:4;stroke-dasharray:none" />
+  </g>
+  <defs
+     id="defs11">
+    <clipPath
+       id="clip0_21_32">
+      <rect
+         width="99.48"
+         height="99.48"
+         fill="white"
+         transform="translate(0.440063 0.955078)"
+         id="rect8" />
+    </clipPath>
+  </defs>
+</svg>
